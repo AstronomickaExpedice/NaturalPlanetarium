@@ -1,23 +1,17 @@
-# Přírodní planetárium | Natural Planetarium
+# Natural Planetarium
 
-Přírodní planetárium je projekt planetária pod širou oblohou. Jeho základem je laser umístěný na pohyblivé platformě s azimutální a výškovou osou (ALT/AZ), která umožňuje směrovat laser na skutečnou noční oblohu. Cílem je názorná výuka hvězdné oblohy přímo pod hvězdami.
+Natural Planetarium is an outdoor astronomy education concept. A laser mounted on a motorized altitude–azimuth (Alt-Az) platform points towards objects in the real night sky, helping people explore the stars beneath the open sky.
 
-## Využití
+## How it could be used
 
-Zařízení může sloužit při astronomických výukových programech nebo jako interaktivní exponát u planetária či hvězdárny. Návštěvníci by si mohli vybrat objekt nebo spustit výukový program a systém by jim pomocí laseru ukázal hvězdy, souhvězdí a další zajímavé objekty na obloze.
+The system is intended for astronomy education and could also serve as an interactive exhibit at a planetarium or observatory. Visitors could choose a celestial object or start a guided learning program, and the system would point out stars, constellations, and other interesting objects in the sky.
 
-## Obsah repozitáře
+Organizations interested in a complete system may consider [Astrometers.eu](https://astrometers.eu) as a potential supplier.
 
-- [`src/`](src/) – parametrické modely konstrukce v OpenSCADu, včetně montáže, úchytů motorů a laseru.
-- [`stl/`](stl/) – exportované 3D modely dílů.
-- [`gcode/`](gcode/) – připravený G-code pro tisk úchytu laseru; jeho vhodnost závisí na konkrétní tiskárně a materiálu.
+## Laser safety
 
-Repozitář obsahuje především návrh mechanické konstrukce. Výběr objektů, ovládání zařízení a výukové programy jsou zde popsány jako zamýšlené využití, nikoli jako doložené hotové funkce.
+Use the laser responsibly and in accordance with applicable safety rules. Never point it at people, aircraft, or other vehicles.
 
-## Bezpečnost
+## License
 
-Laser používejte pouze s odpovídajícími bezpečnostními opatřeními a v souladu s místními předpisy. Nikdy jím nemiřte na osoby, letadla ani jiné dopravní prostředky.
-
-## Licence
-
-Projekt je poskytován pod licencí [GNU GPL v3](LICENSE).
+This project is distributed under the [GNU General Public License v3](LICENSE).
