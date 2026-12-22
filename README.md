@@ -1,5 +1,7 @@
 # Natural Planetarium
 
+![Concept illustration of a laser on an Alt-Az platform pointing towards a constellation under the night sky](images/natural-planetarium-concept.png)
+
 Natural Planetarium is an outdoor astronomy education concept. A laser mounted on a motorized altitude–azimuth (Alt-Az) platform points towards objects in the real night sky, helping people explore the stars beneath the open sky.
 
 ## How it could be used
